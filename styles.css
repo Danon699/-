@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color: #f1f1f1;
+    color: #0f141e;
+
+    font-weight: normal;
+    font-family: 'Roboto', sans-serif;;
+}
+
+.container {
+    max-width: 900px;  /*Максимальная ширина бокса*/
+    margin: auto;
+}
+
+#heading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.info {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.info_text{
+    margin-left: 25px;
+
+    background-color: #b8bcc6;  /*Цвет фона*/
+    font-weight: bolder;  /*Толщина шрифта*/
+    /*color: #f1f1f1;*/
+
+    padding: 20px 20px 20px 20px; /*Размер отступа контента от границы бокса по часовой с верха*/
+    border: 5px solid #76787e; /*Толщина линии границы со всех сторон, тип, цвет */
+    margin-bottom: 15px;  /*Размер отступов бокса от других элементов по часовой с верха*/
+
+    box-sizing: border-box;  /*Учитывает границу в размер бокса*/
+    border-radius: 20px;
+}
+
+.info_text:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(93, 92, 94, 0.3); /* Серая подсветка */
+}
+
+.info_text_group {
+    margin-bottom: 20px; /*!!!!!!!!!!!!!!!!!!!!!!!!!!!!!*/
+}
+
+.info_text_group p {
+    margin: 0px 0px 0px 0px;
+}
+
+.info_text_group h3 {
+    margin: 0px 0px 5px 0px;
+    border-bottom: 2px solid #76787e; /*Толщина линии границы со всех сторон, тип, цвет */
+}
+
+.avatar_img {
+    height: 325px;
+    width: 270px;
+
+    border-radius: 15px;
+    border: 5px solid #76787e;
+}
+
+.avatar_img:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(93, 92, 94, 0.3); /* Серая подсветка */
+}
+
+.card {
+    background-color: #b8bcc6;  /*Цвет фона*/
+    font-weight: bolder;  /*Толщина шрифта*/
+    /*color: #f1f1f1;*/
+
+    padding: 0px 15px 15px 15px; /*Размер отступа контента от границы бокса по часовой с верха*/
+    border: 5px solid #76787e; /*Толщина линии границы со всех сторон, тип, цвет */
+    margin-bottom: 15px;  /*Размер отступов бокса от других элементов по часовой с верха*/
+
+    box-sizing: border-box;  /*Учитывает границу в размер бокса*/
+    border-radius: 20px;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(93, 92, 94, 0.3); /* Серая подсветка */
+}
+
+.list {
+    padding: 0px 20px;
+}
+
+.list li {
+    margin-bottom: 10px;
+}
+
+.table_first {
+    width: 30%;
+    margin: auto;
+}
+
+.table_first td{
+    padding-bottom: 10px;
+}
+
+.table_second {
+    width: 80%;
+    margin: auto;
+}
+
+.table_second th {
+    padding-bottom: 10px; /*Отступ от контента до границы(border) снизу на 10рх*/
+    border-bottom: 2px solid #0f141e; /*Толщина линии границы снизу, тип, цвет */
+}
+.table_second td {
+    text-align: center; /*Выравнивает текст по центру*/
+    padding-top: 10px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-around
+}
+
+.contact {
+    padding-bottom: 10px;
+}
+
+.contact:hover {
+    opacity: 0.7; /*Создает эффект при наведении*/
+    transform: translateY(-4px);
+}
